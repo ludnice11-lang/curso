@@ -7,35 +7,31 @@ import { Component } from '@angular/core';
   templateUrl: './array.html',
 })
 export class Array {
-  /**Var de number */
   numero: number = 40;
-  /***Queremos o predio */
-  numeros: number[] = [10, 20, 30, 40, 50, 10000000];
-
-/**var de string */
-localstring: string = "Olá, eu sou uma string";
-/**Queremos o predio de strings */
-localstrings: string[] = ["Olá, eu sou uma string", "Outra string", "Mais uma string"];
-
+  // Queremos o predio
+  numeros: number[] = [1, 2, 3, 4, 5, 6, 7, 8, 9, 1000]; // pode colocar vazio [] ou abastecer os dados
+  //var de string
+  localstring: string = "Marisa";
+  // Queremos o predio de strings
+  localstrings: string[] = ["Marisa", "roberta", "carlos", "5000", "antonio"]; // pode colocar vazio [] ou abastecer de dados
 
   constructor() {
+    console.log(this.numeros);
     console.log(this.numeros[0]);
-    console.log(this.numeros[10]);
-    //console.log(this.numeros[5]); não existe, vai dar undefined, não tem no array
-    // criamos uma variavel local 'i' e fazemos a comparaçao dela com outro numero e depois o incremento*/
-    for (let i = 0; i < this.numeros.length; i++) {
-      const element = this.numeros[i];
-      console.log( "meu indice, ou meu Andar: ", i, "Meu Predio de numeros: " + element);
+    console.log(this.numeros[9]);
+    //console.log(this.numeros[10]); // não tem no array, funciona e dá undefined
+    //criamos uma variavel local "i" e fazemos a comparação dela com outro numero e depois incremento
+    for (let i: number = 0; i < this.numeros.length; i++) {
+      const element: number = this.numeros[i];
+      console.log("meu Indice, ou meu Andar: ", i, " Meu Predio de numeros: ", this.numeros[i]);
+      //console.log(this.numeros[i]);
     }
 
-    console.log("Agora vamos fazer o mesmo com strings");
-    console.log(this.localstrings[3]);
-
+    console.log("************");
+    console.log(this.localstrings[5]);
     for (let i = 0; i < this.localstrings.length; i++) {
       const element = this.localstrings[i];
-      console.log( "meu indice, ou meu Andar: ", i, "Meu Predio de strings: " + element);
-    } 
 
-  }//fim do constructor
-
-}//fim da classe
+    }
+  }
+}
