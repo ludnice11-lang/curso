@@ -1,8 +1,34 @@
 <p>array works!</p>
 
 <!-- percorrendo o array no html -->
+ <p>Minha interpolação</p>
+ 
+ <!-- a tag ul é uma lista não ordenada -->
 <ul>
   @for (item of this.numeros; track $index) {
     <li>{{ item }}</li>
   }
 </ul>
+
+<!-- a tag ol é uma lista ordenada -->
+<ol>
+  @for (item of this.numeros; track $index) {
+    <li>Minha lista Ordenada: {{ item }}</li>
+  }
+</ol>
+
+<!-- temos 1 objeto -->
+<p>nosso objeto id {{ this.lucas.id }}</p>
+<p>nosso objeto nome: {{ this.lucas.nome }}</p>
+<p>nosso objeto endereço: {{ this.lucas.endereco }}</p>
+<p>nosso objeto curso: {{ this.lucas.curso }}</p>
+<p>nosso objeto aprovação: {{ this.lucas.aprovacao }}</p>
+@for (item of this.lucas.ucs; track $index) {
+  <p>nosso objeto uc: {{ item }}</p>
+}
+
+
+
+<!-- temos o for para objetos -->
+
+
