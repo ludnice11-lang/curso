@@ -3,5 +3,9 @@
     <img class="localAvatar" src="/img/avatar.png" alt="Avatar">
 
     <!-- 2º filho: o nome. As {{ }} mostram o valor da variável "nome" do avatar.ts -->
-    <span class="localName">{{ nome }}</span>
+    <span class="localName">{{ this.nome }}</span>
+
+    <!-- 3º filho: o botão de sair -->
+    <!-- Evento de click: ao clicar, chama a função signOut() do avatar.ts -->
+    <button class="localLogout" (click)="signOut()">SignOut</button>
 </div>

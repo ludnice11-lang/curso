@@ -7,13 +7,25 @@
 
 /* a imagem redonda */
 .localAvatar {
-    width: 70px;
-    height: 70px;
-    border-radius: 50%;  /* deixa a imagem redonda */
-    object-fit: cover;   /* preenche o círculo sem deformar a imagem */
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;/* deixa a imagem redonda */
+    object-fit: cover; /* preenche o círculo sem deformar a imagem */
+    background: rgba(211, 203, 203, 0.096); /* fundo cinza claro */
+
 }
 
 /* o nome ao lado da imagem */
 .localName {
     color: white;
+    font-size: 0.9em;
+}
+
+/* o botão de logout */
+.logout-button {
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    border-radius: 5%;
+ 
 }
