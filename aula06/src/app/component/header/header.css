@@ -18,8 +18,17 @@ width: 95%; /* ocupa toda a largura da tela */
 
 }
 
+/* caixa que guarda os links */
 .localLinks {
-display: flex; 
+display: flex; /* coloca os links um do lado do outro */
+
+
+}
+
+.localLinks a {
+    margin: 15px;   /* espaço entre os links */
+    color: rgb(red green blue / alpha)
+    
 
 
 }
