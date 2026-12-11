@@ -1,7 +1,8 @@
 import { Component } from '@angular/core';
+import { Avatar } from '../avatar/avatar';
 
 @Component({
-  imports: [],
+  imports: [Avatar],
   selector: 'app-header',
   styleUrl: './header.css',
   templateUrl: './header.html',
