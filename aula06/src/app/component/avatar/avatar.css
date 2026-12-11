@@ -1,0 +1,19 @@
+/* caixa que guarda a imagem e o nome */
+.avatar-container {
+    display: flex;        /* coloca a imagem e o nome lado a lado */
+    align-items: center;  /* centraliza na vertical */
+    gap: 10px;            /* espaço entre a imagem e o nome */
+}
+
+/* a imagem redonda */
+.localAvatar {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;  /* deixa a imagem redonda */
+    object-fit: cover;   /* preenche o círculo sem deformar a imagem */
+}
+
+/* o nome ao lado da imagem */
+.localName {
+    color: white;
+}

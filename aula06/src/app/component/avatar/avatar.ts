@@ -6,4 +6,7 @@ import { Component } from '@angular/core';
   styleUrl: './avatar.css',
   templateUrl: './avatar.html',
 })
-export class Avatar {}
+export class Avatar {
+  // variável com o nome que aparece ao lado da imagem
+  nome: string = "Ludnice";
+}
