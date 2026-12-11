@@ -1,0 +1,17 @@
+
+/* Estilo do cabeçalho */
+.localHeader {
+width: 100%;          /* ocupa toda a largura da tela */
+height: 20vh;         /* altura = 20% da altura da tela (vh = altura da janela) */
+display: flex;        /* organiza os elementos de dentro lado a lado */
+align-items: center;  /* centraliza os elementos na vertical (de cima para baixo) */
+background: linear-gradient(135deg, #6b87e3, #c09af0); /* fundo degradê na diagonal: de azul para lilás */
+
+}
+
+/* Estilo do menu de navegação */
+.localNav {
+display: flex;                   /* coloca os itens do menu lado a lado */
+justify-content: space-between;  /* espalha os itens: o primeiro na esquerda, o último na direita e o resto distribuído no meio */
+
+}
