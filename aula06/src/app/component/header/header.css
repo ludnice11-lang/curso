@@ -1,59 +1,63 @@
-
 /* Estilo do cabeçalho */
 .localHeader {
-width: 100%;          /* ocupa toda a largura da tela */
-height: 20vh;         /* altura = 20% da altura da tela (vh = altura da janela) */
-display: flex;        /* organiza os elementos de dentro lado a lado */
-align-items: center;  /* centraliza os elementos na vertical (de cima para baixo) */
-background: linear-gradient(135deg, #011557, #1b376b); /* fundo degradê na diagonal */
-justify-content: space-evenly; /* centraliza os elementos na horizontal (da esquerda para a direita) */
+    min-height: 20vh;               /* no mínimo 20% da altura da tela (vh = altura da janela) */
+    display: flex;                  /* organiza os elementos de dentro lado a lado */
+    align-items: center;            /* centraliza na vertical */
+    justify-content: space-evenly;  /* espaços iguais entre os elementos e nas pontas */
+    background: linear-gradient(135deg, #011557, #1b376b); /* fundo degradê na diagonal */
 }
 
 /* Estilo do menu de navegação */
 .localNav {
-display: flex; /* coloca os itens do menu lado a lado */
-justify-content: space-between;  /* espalha os itens: o primeiro na esquerda, o último na direita e o resto distribuído no meio */
-align-items: center; /* centraliza os itens na vertical */
-width: 95%; /* ocupa toda a largura da tela */
-
+    display: flex;                   /* links e avatar lado a lado */
+    justify-content: space-between;  /* links na esquerda, avatar na direita */
+    align-items: center;             /* centraliza na vertical */
+    width: 95%;                      /* 95% da largura do header */
 }
 
 /* caixa que guarda os links */
 .localLinks {
-display: flex; /* coloca os links um do lado do outro */
-
-
+    display: flex;  /* coloca os links um do lado do outro */
 }
 
 /* os links no estado normal (sem o mouse por cima) */
 .localLinks a {
-    margin: 15px;                  /* espaço em volta de cada link, para não ficarem grudados */
-    color: rgba(255, 255, 255, 1); /* texto branco */
-    text-decoration: none;         /* tira o sublinhado que o link tem por padrão */
+    margin: 15px;           /* espaço em volta de cada link */
+    color: white;           /* texto branco */
+    text-decoration: none;  /* tira o sublinhado que o link tem por padrão */
 }
 
 /* os links quando o mouse passa por cima (:hover) */
 .localLinks a:hover {
-    color: #c9c7cf;                /* muda o texto para roxo escuro */
-    text-decoration: underline;    /* mostra o sublinhado */
+    color: #c9c7cf;              /* cinza claro */
+    text-decoration: underline;  /* mostra o sublinhado */
 }
 
-@media (max-width: 480px) {
+/* tablets e celulares (telas com até 768px de largura) */
+@media (max-width: 768px) {
     .localHeader {
-      padding: 10px; /* reduz o padding para telas menores */
-    }
-
-    .localNav {
-      flex-direction: column; /* empilha os itens do menu verticalmente */
-      gap: 10px; /* adiciona espaço entre os itens do menu */
-    }
-
-    .localLinks {
-        flex-direction: column; /* empilha os links verticalmente */
-        align-items: center; /* centraliza os links horizontalmente */
+        padding: 0 10px;  /* 0 em cima e embaixo, 10px nos lados */
     }
 
     .localLinks a {
-        margin: 5px 0; /* espaço em volta de cada link, para não ficarem grudados */
+        margin: 10px;
+        font-size: 0.9rem;  /* 90% do tamanho padrão da letra (rem) */
+    }
+}
+
+/* celulares pequenos (telas com até 480px de largura) */
+@media (max-width: 480px) {
+    .localHeader {
+        padding: 10px;
+    }
+
+    .localNav {
+        flex-direction: column;  /* empilha: links em cima, avatar embaixo */
+        gap: 10px;               /* espaço entre os links e o avatar */
+    }
+
+    .localLinks a {
+        margin: 5px;
+        font-size: 0.8rem;
     }
 }
