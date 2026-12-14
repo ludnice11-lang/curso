@@ -1,0 +1,35 @@
+
+:host { /* Representa todo o componente Angular */
+
+    
+    display: flex; /* Ativa o Flexbox para facilitar o alinhamento dos elementos */
+
+    flex-direction: column; /* Organiza os elementos na vertical */
+
+    align-items: center; /* Centraliza horizontalmente */
+
+    text-align: center; /* Centraliza os textos */
+
+    min-height: 100vh; /* Ocupa toda a altura da tela */
+    /* Cria uma borda preta de 4 pixels */
+    border: 4px solid navy;
+
+
+    border-radius: 15px;/* Arredonda os cantos da borda */
+    border: 20px solid rgb(148, 60, 60);
+
+    margin: 40px; /* Cria um espaço entre a borda e a borda da tela */
+}
+
+
+/* Centraliza imagens */
+img {
+    display: block;
+    margin: 0 auto;
+}
+
+/* Remove o recuo padrão das listas */
+ul, ol {
+    padding: 0;
+    list-style-position: inside;
+}
